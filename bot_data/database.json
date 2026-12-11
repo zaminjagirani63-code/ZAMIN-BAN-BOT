@@ -1,0 +1,27 @@
+
+{
+  "owners": [
+    8899216878
+  ],
+  "premium": [],
+  "all_users": [],
+  "referrals": {},
+  "referral_codes": {},
+  "temp_premium": {},
+  "temp_owners": {},
+  "daily_claims": {},
+  "referred_by": {},
+  "pending_referrals": {},
+  "banned_users": [],
+  "redeem_keys": {},
+  "stats": {
+    "total_bans": 0,
+    "total_unbans": 0
+  },
+  "settings": {
+    "maintenance": false,
+    "ref_target": 5,
+    "ref_reward_hours": 1,
+    "channels": []
+  }
+}
